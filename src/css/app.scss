@@ -1,1 +1,25 @@
+
 // app global css
+body,
+.q-btn,
+.q-field,
+.q-item {
+    font-family: 'IBM Plex Sans Thai', 'Roboto', sans-serif;
+}
+
+.font-display {
+    font-family: 'Playfair Display', 'IBM Plex Sans Thai', serif !important;
+}
+
+body.body--light {
+    background: #f7f4ee;
+}
+
+.page-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.rounded-lg {
+    border-radius: 16px;
+}
