@@ -1,38 +1,15 @@
-# The Villa Collection (the-villa-collection)
+Lab8 – The Villa Collection
 
-## Install the dependencies
+GitHub Repository: https://github.com/Ice-Thawanrat/the-villa-collection
+Deploy URL (Vercel): https://the-villa-collection.vercel.app
 
-```bash
-pnpm install
-# or: yarn/npm/bun install
-```
+Mock API (JSON Server บน Render)
+- API URL: https://villa-api-ofvz.onrender.com
+- GitHub: https://github.com/Ice-Thawanrat/villa-api
 
-### Start the app in development mode (HMR, error reporting, etc.)
+บัญชีทดสอบ
+- User:  demo / 123456
+- Admin: admin / admin123
 
-```bash
-quasar dev
-```
-
-### Format & Lint the files
-
-```bash
-pnpm run lint
-# or: yarn/npm/bun run lint
-```
-
-...or just check formatting & linting:
-
-```bash
-pnpm run lint:check
-# or: yarn/npm/bun run lint:check
-```
-
-### Build the app for production
-
-```bash
-quasar build
-```
-
-### Customize the configuration
-
-See [Configuring quasar.config.js](https://v2.quasar.dev/quasar-cli-vite/quasar-config-file).
+หมายเหตุ: API ใช้แผนฟรีของ Render ถ้าไม่มีคนใช้ server จะหลับ
+ครั้งแรกที่เปิดอาจรอประมาณ 50 วินาที
