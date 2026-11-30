@@ -1,7 +1,7 @@
 Lab8 – The Villa Collection
 
-GitHub Repository: https://github.com/Ice-Thawanrat/the-villa-collection
-Deploy URL (Vercel): https://the-villa-collection.vercel.app
+- GitHub Repository: https://github.com/Ice-Thawanrat/the-villa-collection
+- Deploy URL (Vercel): https://the-villa-collection.vercel.app
 
 Mock API (JSON Server บน Render)
 - API URL: https://villa-api-ofvz.onrender.com
